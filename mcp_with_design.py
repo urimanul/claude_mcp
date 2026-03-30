@@ -21,7 +21,7 @@ except ImportError as e:
     sys.exit(1)
 
 # --- 設定 ---
-GEMINI_API_KEY = "AIzaSyASIUGOaPR5Y2LnfkjMlXTRXQCVJAhY7w0"
+GEMINI_API_KEY = ""
 '''DB_CONFIG = {
     "host": "www.ryhintl.com",
     "dbname": "smair",
